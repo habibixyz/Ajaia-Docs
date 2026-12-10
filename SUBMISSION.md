@@ -7,8 +7,8 @@
 
 ## Live Links & Demo Credentials
 
-- **Live Deployment URL:** `[INSERT DEPLOYED URL HERE]`
-- **Walkthrough Video URL:** See [`WALKTHROUGH_VIDEO_URL.txt`](./WALKTHROUGH_VIDEO_URL.txt) (`[INSERT LOOM / YOUTUBE LINK HERE]`)
+- **Live Deployment URL:** https://ajaia-docs-kqbn.onrender.com
+- **Walkthrough Video URL:** https://www.loom.com/share/cae22f5e2eb34a33a4090fafa0c6360b
 
 ### Reviewer Test Accounts
 Click any of the three **One-Click Reviewer Accounts** on the login screen (or use the **Switch User** bar inside the workspace):
@@ -25,8 +25,7 @@ Click any of the three **One-Click Reviewer Accounts** on the login screen (or u
 3. **[`ARCHITECTURE.md`](./ARCHITECTURE.md)** — Architecture note covering prioritization, data model, tradeoffs, and deliberate scope cuts
 4. **[`AI_WORKFLOW.md`](./AI_WORKFLOW.md)** — AI-native workflow note covering tools used, accelerations, rejected/modified outputs, and verification
 5. **[`SUBMISSION.md`](./SUBMISSION.md)** — This submission index
-6. **[`WALKTHROUGH_VIDEO_URL.txt`](./WALKTHROUGH_VIDEO_URL.txt)** — Text file containing the 3–5 minute walkthrough video link
-7. **`sample-imports/`** — Sample `.md` and `.txt` files ready to test the file-import workflow
+6. **`sample-imports/`** — Sample `.md` and `.txt` files ready to test the file-import workflow
 
 ---
 
