@@ -1,0 +1,10 @@
+Weekly Product Engineering Standup
+
+Highlights:
+- Completed rich-text editor toolbar and debounced auto-save
+- Added .txt, .md, and .docx import pipeline with server-side HTML sanitization
+- Verified Owner / Editor / Viewer role enforcement
+
+Next Up:
+- Real-time presence indicators
+- Version history snapshots
